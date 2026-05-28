@@ -113,6 +113,70 @@ def main() -> None:
     print(f"full grid:")
     print(f"  ratio min/median/max: {df.ratio.min():.4f} / {df.ratio.median():.4f} / {df.ratio.max():.4f}")
 
+    # --- Per-cell Lemma 1 leading-order check (corrected closed form) ---
+    # C(p, rho) = (1/2) * | (1+rho)(1-2p)^2 / [16(1-rho) u^2] - 1/(6 u) |
+    # with u = p(1-p). The lemma states |dev| <= C(p_m, rho) * delta^2 + O(delta^4)
+    # where p_m = (p_A + p_B) / 2 is the midpoint.
+    #
+    # The package's parametric_required_n_* functions return *integer*
+    # ceiling sample sizes, which introduces rounding noise that swamps
+    # the small O(delta^2) deviation we are trying to measure. Recompute
+    # n_h / N* in exact float arithmetic below for the bound check.
+    import math as _math
+    K = (1.95996 + 0.84162) ** 2
+    rows_exact = []
+    for _, row in df.iterrows():
+        pA = row["p_a"]
+        d  = row["delta"]
+        pB = pA - d
+        rho_v = row["rho"]
+        if pB <= 0 or pB >= 1:
+            continue
+        qA, qB = 1 - pA, 1 - pB
+        try:
+            h = 2 * (_math.asin(_math.sqrt(pA)) - _math.asin(_math.sqrt(pB)))
+        except ValueError:
+            continue
+        sigD2 = pA * qA + pB * qB - 2 * rho_v * _math.sqrt(pA * qA * pB * qB)
+        nh_exact = (1 - rho_v) * K / h**2
+        Nstar_exact = K * sigD2 / d**2
+        rows_exact.append({
+            "p_a": pA, "rho": rho_v, "delta": d,
+            "ratio_exact": nh_exact / Nstar_exact,
+        })
+    df_exact = pd.DataFrame(rows_exact)
+    p_m = df_exact["p_a"] - df_exact["delta"] / 2.0
+    u_m = p_m * (1.0 - p_m)
+    rho = df_exact["rho"]
+    df_exact["C_corrected"] = 0.5 * np.abs(
+        (1.0 + rho) * (1.0 - 2.0 * p_m) ** 2 / (16.0 * (1.0 - rho) * u_m**2)
+        - 1.0 / (6.0 * u_m)
+    )
+    df_exact["abs_dev"] = np.abs(df_exact["ratio_exact"] - 0.5)
+    df_exact["emp_coeff"] = df_exact["abs_dev"] / df_exact["delta"] ** 2
+    df_exact["rel_err"] = (df_exact["emp_coeff"] - df_exact["C_corrected"]).abs() / (df_exact["C_corrected"] + 1e-9)
+
+    # Restrict to the regime where the leading-order term dominates.
+    smalld = df_exact[(df_exact["delta"] <= 0.05) & (df_exact["rho"] <= 0.7)]
+    print()
+    print(f"=== Leading-order coefficient check (corrected C, exact float arithmetic) ===")
+    print(f"  small-delta regime (delta <= 0.05, rho <= 0.7): {len(smalld)} cells")
+    print(f"  |emp_coeff - C| / C  --  median: {smalld['rel_err'].median():.4f}, "
+          f"max: {smalld['rel_err'].max():.4f}")
+    print(f"  emp_coeff vs C agree to better than 5%: "
+          f"{int((smalld['rel_err'] <= 0.05).sum())}/{len(smalld)} cells")
+
+    # Sanity-check anchors
+    print()
+    print(f"=== Sanity-check anchors ===")
+    for pv, rv in [(0.5, 0.0), (0.5, 0.7), (0.65, 0.0), (0.8, 0.5)]:
+        uv = pv * (1.0 - pv)
+        C_val = 0.5 * abs(
+            (1 + rv) * (1 - 2 * pv) ** 2 / (16 * (1 - rv) * uv**2)
+            - 1.0 / (6 * uv)
+        )
+        print(f"  C({pv}, {rv}) = {C_val:.4f}")
+
 
 if __name__ == "__main__":
     main()
