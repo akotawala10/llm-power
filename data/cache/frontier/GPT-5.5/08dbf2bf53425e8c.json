@@ -1,0 +1,1 @@
+{"doc_id": "08dbf2bf53425e8c", "model": "GPT-5.5", "category": "math", "pred": "A", "truth": "A", "score": 1, "response": "Ken makes 25 necklaces.  \nTami makes \\(m\\) more than Ken, so Tami makes \\(25 + m\\) necklaces.  \n\nTotal necklaces:\n\n\\[\n25 + (25 + m)\n\\]\n\nThis matches option (A). the answer is (A)"}

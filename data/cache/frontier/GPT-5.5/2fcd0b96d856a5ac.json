@@ -1,0 +1,1 @@
+{"doc_id": "2fcd0b96d856a5ac", "model": "GPT-5.5", "category": "economics", "pred": "G", "truth": "G", "score": 1, "response": "The Breusch-Godfrey test is used to test for autocorrelation of higher orders, including autocorrelation up to third order. The Durbin-Watson test is mainly for first-order autocorrelation.\n\nTherefore, the answer is (G)."}

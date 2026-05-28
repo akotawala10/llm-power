@@ -1,0 +1,1 @@
+{"doc_id": "a444656374eb0e3a", "model": "GPT-5.5", "category": "computer science", "pred": "D", "truth": "D", "score": 1, "response": "Nearest neighbors classification compares the new instance against all \\(N\\) training instances, so its classification runtime is \\(O(N)\\).\n\nthe answer is (D)"}

@@ -1,0 +1,1 @@
+{"doc_id": "211b85a22a5747d1", "model": "GPT-5.5", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "Since \\(A\\), \\(B\\), and \\(C\\) are mutually independent, the probability that all three occur is\n\n\\[\nP(A \\cap B \\cap C)=P(A)P(B)P(C)=0.5 \\times 0.8 \\times 0.9=0.36.\n\\]\n\nthe answer is (I)"}

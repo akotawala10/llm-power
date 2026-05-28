@@ -1,0 +1,1 @@
+{"doc_id": "8b480fe2fc677354", "model": "GPT-5.4", "category": "engineering", "pred": "H", "truth": "H", "score": 1, "response": "For an ideal inductor, there is no resistance, so it does not dissipate real power. It only stores energy in its magnetic field and returns it back to the circuit.\n\nTherefore, power dissipation in an ideal inductor is zero.\n\nthe answer is (H)"}

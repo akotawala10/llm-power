@@ -1,0 +1,1 @@
+{"doc_id": "ce6cf32f54bd23b8", "model": "GPT-5.5", "category": "computer science", "pred": "H", "truth": "H", "score": 1, "response": "The message is encrypted by the sender and must be decrypted by the intended recipient, i.e., at the receiver site. Therefore, the answer is (H)."}

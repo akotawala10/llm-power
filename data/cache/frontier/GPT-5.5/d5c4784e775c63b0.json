@@ -1,0 +1,1 @@
+{"doc_id": "d5c4784e775c63b0", "model": "GPT-5.5", "category": "philosophy", "pred": "I", "truth": "I", "score": 1, "response": "All birds live in some nest means: for every x, if x is a bird, then there exists some y such that y is a nest and x lives in y.\n\nThis is symbolized as:\n\n(\u2200x)[Bx \u2283 (\u2203y)(Ny \u2022 Lxy)]\n\nSo, the answer is (I)"}

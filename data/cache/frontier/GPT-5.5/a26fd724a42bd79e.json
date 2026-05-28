@@ -1,0 +1,1 @@
+{"doc_id": "a26fd724a42bd79e", "model": "GPT-5.5", "category": "math", "pred": "A", "truth": "A", "score": 1, "response": "In Pascal\u2019s triangle, each row starts and ends with 1, and the second number in a row is one less than the number of entries in that row.\n\nA row with 43 numbers has second number \\(43 - 1 = 42\\).\n\nthe answer is (A)"}

@@ -1,0 +1,1 @@
+{"doc_id": "0a63dede2aaca0d8", "model": "GPT-5.5", "category": "economics", "pred": "E", "truth": "E", "score": 1, "response": "Add the four supply schedules together:\n\n- Constants: \\(16 + 32 + 5 + 60 = 113\\)\n- Price coefficients: \\(4P + 8P - 5P - 10P = -3P\\)\n\nSo the combined supply is:\n\n\\[\nQ^S_{\\text{total}} = 113 - 3P\n\\]\n\nthe answer is (E)"}

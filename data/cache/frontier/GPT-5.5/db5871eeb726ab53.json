@@ -1,0 +1,1 @@
+{"doc_id": "db5871eeb726ab53", "model": "GPT-5.5", "category": "business", "pred": "C", "truth": "C", "score": 1, "response": "In a Bertrand model with identical products and simultaneous price-setting, firms undercut each other until price equals marginal cost. Since production costs are zero, marginal cost is 0. Therefore, the Nash equilibrium price is 0.\n\nthe answer is (C)"}

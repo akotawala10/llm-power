@@ -1,0 +1,1 @@
+{"doc_id": "2daaf1bc5420be64", "model": "GPT-5.5", "category": "computer science", "pred": "J", "truth": "J", "score": 1, "response": "T(n) accumulates the sum of the first \\(n-1\\) positive integers multiplied by 3:\n\n\\[\nT(n)=7+3(1+2+\\cdots+(n-1))\n\\]\n\n\\[\nT(n)=7+3\\cdot \\frac{(n-1)n}{2}\n\\]\n\nThis grows on the order of \\(n^2\\), so the answer is (J)."}

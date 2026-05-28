@@ -1,0 +1,1 @@
+{"doc_id": "689fba06b6a4b14d", "model": "GPT-5.4", "category": "physics", "pred": "A", "truth": "A", "score": 1, "response": "By Coulomb\u2019s law, the electric force varies as \\(1/r^2\\). If the distance is reduced to half (placed twice as close), the force becomes\n\n\\[\n\\frac{1}{(r/2)^2} = \\frac{4}{r^2}\n\\]\n\nso it is four times as large.\n\nthe answer is (A)"}

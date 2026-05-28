@@ -1,0 +1,1 @@
+{"doc_id": "670782de651bcfac", "model": "GPT-5.4", "category": "physics", "pred": "C", "truth": "C", "score": 1, "response": "For overlapping colored light, we use additive color mixing. In additive mixing:\n\n- red + green = yellow\n- green + blue = cyan\n- red + blue = magenta\n\nSo the produced color is **magenta**.\n\nthe answer is (C)"}

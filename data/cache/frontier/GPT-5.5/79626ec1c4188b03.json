@@ -1,0 +1,1 @@
+{"doc_id": "79626ec1c4188b03", "model": "GPT-5.5", "category": "chemistry", "pred": "F", "truth": "F", "score": 1, "response": "The total pressure includes nitrogen, oxygen, and water vapor:\n\n\\[\nP_{\\text{total}} = P_{N_2} + P_{O_2} + P_{H_2O}\n\\]\n\nGiven:\n\n\\[\n700 = 550 + P_{O_2} + 32\n\\]\n\n\\[\nP_{O_2} = 700 - 550 - 32 = 118 \\text{ torr}\n\\]\n\nthe answer is (F)"}

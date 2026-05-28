@@ -1,0 +1,1 @@
+{"doc_id": "72c36721ae0a3630", "model": "GPT-5.5", "category": "computer science", "pred": "D", "truth": "D", "score": 1, "response": "A one-to-one assembler is one where each line/instruction of the assembler language program is translated into exactly one machine word/instruction during assembly.\n\nSo the correct choice is (D).\n\nthe answer is (D)"}

@@ -1,0 +1,1 @@
+{"doc_id": "5bd6d54bfdefbe00", "model": "GPT-5.5", "category": "computer science", "pred": "E", "truth": "E", "score": 1, "response": "Files sent over the Internet are typically divided into packets. These packets may travel across the network and are then reassembled by the receiving device/browser into the original file.\n\nTherefore, the answer is (E)"}

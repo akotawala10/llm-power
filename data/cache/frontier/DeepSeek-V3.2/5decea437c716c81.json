@@ -1,0 +1,1 @@
+{"doc_id": "5decea437c716c81", "model": "DeepSeek-V3.2", "category": "engineering", "pred": null, "truth": "B", "score": null, "response": "Let\u2019s go step by step.  \n\nThe Laplace transform of \\( t^n \\) for \\( n \\) a positive integer is:  \n\n\\[\n\\mathcal{L}\\{t^n\\} = \\frac{n!}{s^{n+1}}, \\quad \\text{"}

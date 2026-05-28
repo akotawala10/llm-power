@@ -1,0 +1,1 @@
+{"doc_id": "50ba7d1955eb4669", "model": "GPT-5.4", "category": "engineering", "pred": "C", "truth": "I", "score": 0, "response": "Both the ALU and the control unit use **registers** as special-purpose storage locations inside the CPU.\n\nSo the answer is **(C)**."}

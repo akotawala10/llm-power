@@ -1,0 +1,1 @@
+{"doc_id": "1b508932d2a56ea1", "model": "GPT-5.5", "category": "physics", "pred": "H", "truth": "H", "score": 1, "response": "Rotational inertia depends on how far the mass is from the axis of rotation: \\(I = \\sum mr^2\\). The farther the mass is from the rotational axis, the larger the rotational inertia.\n\nthe answer is (H)"}

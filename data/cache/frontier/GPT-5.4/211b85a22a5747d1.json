@@ -1,0 +1,1 @@
+{"doc_id": "211b85a22a5747d1", "model": "GPT-5.4", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "For mutually independent events,\n\n\\[\nP(A\\cap B\\cap C)=P(A)P(B)P(C).\n\\]\n\nSo,\n\n\\[\n0.5 \\times 0.8 \\times 0.9 = 0.4 \\times 0.9 = 0.36.\n\\]\n\nThis matches choice (I), so the answer is (I)"}

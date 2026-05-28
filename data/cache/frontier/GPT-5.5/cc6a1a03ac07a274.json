@@ -1,0 +1,1 @@
+{"doc_id": "cc6a1a03ac07a274", "model": "GPT-5.5", "category": "chemistry", "pred": "C", "truth": "C", "score": 1, "response": "A carbon-12 atom has a molar mass of 12 g/mol. The mass of one atom is:\n\n\\[\n\\frac{12\\ \\text{g}}{6.022 \\times 10^{23}\\ \\text{atoms}} \\approx 2.0 \\times 10^{-23}\\ \\text{g/atom}\n\\]\n\nthe answer is (C)"}

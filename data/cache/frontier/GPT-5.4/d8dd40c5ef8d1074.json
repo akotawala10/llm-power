@@ -1,0 +1,1 @@
+{"doc_id": "d8dd40c5ef8d1074", "model": "GPT-5.4", "category": "computer science", "pred": "H", "truth": "H", "score": 1, "response": "Node 0 is directly connected to node 5, since the edge \u27e80,5\u27e9 is in the graph.\n\nSo the shortest path is simply:\n[0, 5]\n\nthe answer is (H)"}

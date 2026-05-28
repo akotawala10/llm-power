@@ -1,0 +1,1 @@
+{"doc_id": "df6d366bfa98faad", "model": "GPT-5.4", "category": "math", "pred": "D", "truth": "D", "score": 1, "response": "Since \\(1\\text{ g} = 100\\text{ cg}\\), convert grams to centigrams by multiplying by 100:\n\n\\[\n0.32 \\times 100 = 32\n\\]\n\nSo \\(0.32\\text{ g} = 32\\text{ cg}\\).\n\nthe answer is (D)"}

@@ -1,0 +1,1 @@
+{"doc_id": "d33cc7a425f3e5fb", "model": "GPT-5.5", "category": "math", "pred": "H", "truth": "H", "score": 1, "response": "The order of \\(S_3\\) is \\(3! = 6\\). The order of \\(\\mathbb{Z}_2\\) is \\(2\\).  \n\nFor the product group \\(S_3 * \\mathbb{Z}_2\\), the order is:\n\n\\[\n6 \\times 2 = 12\n\\]\n\nthe answer is (H)"}

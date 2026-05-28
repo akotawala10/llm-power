@@ -1,0 +1,1 @@
+{"doc_id": "50d759d002a012a0", "model": "Llama-4-Maverick-17B-128E-Instruct-FP8", "category": "physics", "pred": "D", "truth": "D", "score": 1, "response": "To convert Celsius to Kelvin, we need to add 273.15 to the Celsius temperature. So, for 25\u00b0C, we have 25 + 273.15 = 298.15 K. \n\nApproximating this to the nearest answer choice, we get 300 K.\n\nThe answer is (D)."}

@@ -1,0 +1,1 @@
+{"doc_id": "30f873eebda9ad2b", "model": "DeepSeek-V3.2", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "Let\u2019s think step by step.  \n\nThe GCD (greatest common divisor) of 25 and 55:  \n- Factors of 25: 1, 5, 25  \n- Factors of 55: 1, 5, 11, 55  \n- Common factors: 1, 5  \n- Greatest common factor: 5  \n\n**The answer is (G).**"}

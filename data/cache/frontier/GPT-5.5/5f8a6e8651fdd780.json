@@ -1,0 +1,1 @@
+{"doc_id": "5f8a6e8651fdd780", "model": "GPT-5.5", "category": "chemistry", "pred": "H", "truth": "H", "score": 1, "response": "Convert the bond dissociation energy from eV per molecule to kJ/mol:\n\n\\[\n1 \\text{ eV} = 96.485 \\text{ kJ/mol}\n\\]\n\n\\[\n\\Delta H_0^\\circ = 4.4781 \\times 96.485 = 432.07 \\text{ kJ/mol}\n\\]\n\nSo the answer is (H)."}

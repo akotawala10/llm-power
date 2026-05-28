@@ -1,0 +1,1 @@
+{"doc_id": "3ebe0bc9b52128bf", "model": "GPT-5.4", "category": "chemistry", "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}", "score": null}

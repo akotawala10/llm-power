@@ -1,0 +1,1 @@
+{"doc_id": "a3e489d3b0345ca2", "model": "GPT-5.5", "category": "business", "pred": "I", "truth": "I", "score": 1, "response": "Let the previous year\u2019s monthly charge be \\(x\\).\n\nLast year\u2019s bill was 10% more, so:\n\n\\[\n1.10x = 17.05\n\\]\n\n\\[\nx = \\frac{17.05}{1.10} = 15.50\n\\]\n\nSo the monthly charge the previous year was **$15.50**; the answer is (I)"}

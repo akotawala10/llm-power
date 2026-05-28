@@ -1,0 +1,1 @@
+{"doc_id": "1d258c8b59159b2c", "model": "GPT-5.5", "category": "math", "pred": "H", "truth": "H", "score": 1, "response": "Estimate \\(4{,}286 \\times 390\\) by rounding:\n\n\\(4{,}286 \\approx 4{,}000\\) and \\(390 \\approx 400\\).\n\nThen:\n\n\\[\n4{,}000 \\times 400 = 1{,}600{,}000\n\\]\n\nSo the best estimate is \\(1{,}600{,}000\\), the answer is (H)"}

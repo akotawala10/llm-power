@@ -1,0 +1,1 @@
+{"doc_id": "13a7543a690842e1", "model": "GPT-5.5", "category": "math", "pred": "H", "truth": "H", "score": 1, "response": "A negative divided by a negative is positive.\n\n\\[\n-40 \\div (-8) = 40 \\div 8 = 5\n\\]\n\nthe answer is (H)"}

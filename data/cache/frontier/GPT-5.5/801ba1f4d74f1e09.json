@@ -1,0 +1,1 @@
+{"doc_id": "801ba1f4d74f1e09", "model": "GPT-5.5", "category": "math", "pred": "E", "truth": "E", "score": 1, "response": "Using the product rule,\n\n\\[\np'(x)=f'(x)g(x)+f(x)g'(x)\n\\]\n\nAt \\(x=2\\):\n\n\\[\np'(2)=f'(2)g(2)+f(2)g'(2)\n\\]\n\nSubstitute the given values:\n\n\\[\np'(2)=(-4)(1)+(3)(6)=-4+18=14\n\\]\n\nthe answer is (E)"}

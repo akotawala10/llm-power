@@ -1,0 +1,1 @@
+{"doc_id": "b049b048a251f541", "model": "GPT-5.4", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "Using Vieta\u2019s formulas for \\(2x^2+15x+16=0\\):\n\n- \\(m+n=-\\frac{15}{2}\\)\n- \\(mn=\\frac{16}{2}=8\\)\n\nThen\n\\[\n\\frac{1}{m}+\\frac{1}{n}=\\frac{m+n}{mn}=\\frac{-15/2}{8}=-\\frac{15}{16}=-0.9375\n\\]\n\nSo the answer is (G)"}

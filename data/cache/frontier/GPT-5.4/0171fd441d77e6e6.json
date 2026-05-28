@@ -1,0 +1,1 @@
+{"doc_id": "0171fd441d77e6e6", "model": "GPT-5.4", "category": "economics", "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}", "score": null}

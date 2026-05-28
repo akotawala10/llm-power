@@ -1,0 +1,1 @@
+{"doc_id": "4793a4948e92c26c", "model": "GPT-5.5", "category": "business", "pred": "F", "truth": "F", "score": 1, "response": "The preferred stock pays an annual dividend of 5.5% of its $50 par value:\n\n$0.055 \\times 50 = 2.75$\n\nRate of return based on selling price $52.75$:\n\n$2.75 \\div 52.75 \\approx 0.0521 = 5.2\\%$\n\nthe answer is (F)"}

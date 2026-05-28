@@ -1,0 +1,1 @@
+{"doc_id": "fdbc88e1b7f3a6dc", "model": "GPT-5.5", "category": "engineering", "pred": "H", "truth": "H", "score": 1, "response": "Power expended in the shunt field winding is:\n\n\\[\nP = \\frac{V^2}{R}\n\\]\n\nGiven:\n\n\\[\nV = 220\\text{ V}, \\quad R = 110\\Omega\n\\]\n\n\\[\nP = \\frac{220^2}{110} = \\frac{48400}{110} = 440\\text{ W}\n\\]\n\nthe answer is (H)"}

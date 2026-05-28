@@ -1,0 +1,1 @@
+{"doc_id": "a38e2f64bc5f2331", "model": "GPT-5.4", "category": "math", "pred": "B", "truth": "E", "score": 0, "response": "Each basket uses 3 apples, and Lucy has 24 apples total. If \\(b\\) is the number of baskets, then\n\n\\[\n3b = 24\n\\]\n\nwhich is the same as\n\n\\[\nb \\times 3 = 24\n\\]\n\nSo the correct choice is **(B)**, and the answer is (B)"}

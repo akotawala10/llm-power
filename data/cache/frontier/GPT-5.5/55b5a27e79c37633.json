@@ -1,0 +1,1 @@
+{"doc_id": "55b5a27e79c37633", "model": "GPT-5.5", "category": "math", "pred": "A", "truth": "A", "score": 1, "response": "A 20% success rate means 2 out of 10 equally likely digits should represent a successful sale, and the remaining 8 out of 10 should represent failure.\n\nOption (A) assigns 0 and 1 to success, which is 2 digits out of 10, or 20%.\n\nthe answer is (A)"}

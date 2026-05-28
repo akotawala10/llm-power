@@ -1,0 +1,1 @@
+{"doc_id": "4171ac54d67f0e45", "model": "GPT-5.5", "category": "engineering", "pred": "H", "truth": "H", "score": 1, "response": "A combinational PLD with a fixed AND array and a programmable OR array is a PROM. In PROM, the AND array acts like a fixed decoder, while the OR array is programmable.\n\nthe answer is (H)"}

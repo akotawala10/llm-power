@@ -1,0 +1,1 @@
+{"doc_id": "4e98500bcca7470f", "model": "GPT-5.5", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "Since \\(x\\) and \\(y\\) are directly proportional, \\(x = ky\\).\n\nGiven \\(x=3\\) when \\(y=8\\):\n\n\\[\n3 = 8k \\Rightarrow k=\\frac{3}{8}\n\\]\n\nWhen \\(y=13\\):\n\n\\[\nx = \\frac{3}{8}\\cdot 13 = \\frac{39}{8}=4.875\n\\]\n\nthe answer is (G)"}

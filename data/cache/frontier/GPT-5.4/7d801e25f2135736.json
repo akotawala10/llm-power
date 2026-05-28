@@ -1,0 +1,1 @@
+{"doc_id": "7d801e25f2135736", "model": "GPT-5.4", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "\u201cAt least one\u201d means one or more, so for the random variable \\(X\\) this is\n\n\\[\nP(X \\ge 1).\n\\]\n\nThe easiest equivalent expression is the complement:\n\n\\[\nP(X \\ge 1)=1-P(X=0).\n\\]\n\nThat matches choice (I), so the answer is (I)"}

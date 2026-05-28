@@ -1,0 +1,1 @@
+{"doc_id": "ac794a6ba73ae7fd", "model": "GPT-5.5", "category": "business", "pred": "H", "truth": "H", "score": 1, "response": "A 3% prepayment penalty is applied to the remaining mortgage balance of $7,000.\n\nPenalty = 3% \u00d7 $7,000 = 0.03 \u00d7 $7,000 = $210\n\nTotal amount to pay = $7,000 + $210 = $7,210\n\nthe answer is (H)"}

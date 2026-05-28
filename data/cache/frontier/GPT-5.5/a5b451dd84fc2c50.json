@@ -1,0 +1,1 @@
+{"doc_id": "a5b451dd84fc2c50", "model": "GPT-5.5", "category": "physics", "pred": "F", "truth": "F", "score": 1, "response": "Convert Celsius to Kelvin using:\n\n\\(K = ^\\circ C + 273\\)\n\nSo:\n\n- \\(20^\\circ C = 20 + 273 = 293K\\)\n- \\(-5^\\circ C = -5 + 273 = 268K\\)\n\nThis matches option (F), so the answer is (F)"}

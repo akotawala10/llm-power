@@ -1,0 +1,1 @@
+{"doc_id": "14e99d121b04ac5e", "model": "DeepSeek-V3.2", "category": "math", "pred": "C", "truth": "C", "score": 1, "response": "Let\u2019s solve step by step.  \n\nWe have:  \n\\[\nx - 10.5 = -11.6\n\\]  \nAdd \\(10.5\\) to both sides:  \n\\[\nx = -11.6 + 10.5\n\\]  \n\\[\nx = -1.1\n\\]  \n\nThat matches option (C).  \n\n**The answer is (C).**"}

@@ -1,0 +1,1 @@
+{"doc_id": "e0c8b0ef92cee8c6", "model": "GPT-5.5", "category": "computer science", "pred": "C", "truth": "C", "score": 1, "response": "Round-robin scheduling gives each job a turn in a fixed cyclic order, so no job can wait indefinitely as long as the scheduler continues cycling through the ready jobs.\n\nthe answer is (C)"}

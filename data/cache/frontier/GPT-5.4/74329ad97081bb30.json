@@ -1,0 +1,1 @@
+{"doc_id": "74329ad97081bb30", "model": "GPT-5.4", "category": "business", "pred": "A", "truth": "A", "score": 1, "response": "Use the given conversions.\n\nFor (A):  \n1 liter = 0.264 gallon  \n12 liters = 12 \u00d7 0.264 = 3.168 gallons\n\nFor (B):  \n1 quart = 0.946 liter  \n10 quarts = 10 \u00d7 0.946 = 9.46 liters\n\nThis matches option (A), so the answer is (A)"}

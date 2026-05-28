@@ -1,0 +1,1 @@
+{"doc_id": "ce6cf32f54bd23b8", "model": "GPT-5.4", "category": "computer science", "pred": "H", "truth": "H", "score": 1, "response": "Encryption is done by the sender, and decryption is done by the intended recipient.\n\nSo the correct choice is **Receiver site**.\n\nthe answer is **(H)**"}

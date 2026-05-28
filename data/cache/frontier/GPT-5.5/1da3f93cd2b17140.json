@@ -1,0 +1,1 @@
+{"doc_id": "1da3f93cd2b17140", "model": "GPT-5.5", "category": "economics", "pred": "G", "truth": "G", "score": 1, "response": "GDP is the total market value of final goods produced.\n\nCheese: \\(10 \\times \\$3 = \\$30\\)  \nCrackers: \\(20 \\times \\$2 = \\$40\\)\n\nTotal GDP: \\(\\$30 + \\$40 = \\$70\\)\n\nthe answer is (G)"}

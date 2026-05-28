@@ -1,0 +1,1 @@
+{"doc_id": "ad2d57fccb3007c9", "model": "GPT-5.5", "category": "math", "pred": "D", "truth": "D", "score": 1, "response": "Statement 1 is true: if one of \\(H\\) or \\(K\\) is normal in \\(G\\), then \\(HK\\) is a subgroup of \\(G\\).\n\nStatement 2 is also true: every group of order \\(p^2\\), where \\(p\\) is prime, is Abelian.\n\nTherefore, the answer is (D)."}

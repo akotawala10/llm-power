@@ -1,0 +1,1 @@
+{"doc_id": "d1e77e7f0245a38f", "model": "GPT-5.5", "category": "biology", "pred": "B", "truth": "B", "score": 1, "response": "Hardy-Weinberg equilibrium assumes a large population, random mating, and absence of selection, mutation, and migration. Genetic drift is a force that changes allele frequencies, so it is not assumed under Hardy-Weinberg equilibrium.\n\nthe answer is (B)"}

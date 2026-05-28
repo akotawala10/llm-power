@@ -1,0 +1,1 @@
+{"doc_id": "a6c6f0f2a5e41638", "model": "GPT-5.5", "category": "philosophy", "pred": "C", "truth": "C", "score": 1, "response": "From \\(A \\supset (B \\bullet C)\\) and \\(\\sim(B \\bullet C)\\), we can infer \\(\\sim A\\) by Modus Tollens.\n\nSo the immediate one-step consequence is \\(\\sim A\\).\n\nthe answer is (C)"}

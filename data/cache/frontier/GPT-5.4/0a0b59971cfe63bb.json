@@ -1,0 +1,1 @@
+{"doc_id": "0a0b59971cfe63bb", "model": "GPT-5.4", "category": "other", "pred": "C", "truth": "C", "score": 1, "response": "Return on assets = profit margin \u00d7 asset turnover.\n\nGiven:\n- ROA = 10% = 0.10\n- Asset turnover = 4\n\nSo profit margin = 0.10 \u00f7 4 = 0.025 = 2.5%.\n\nThe matching choice is (C) 0.025.\n\nthe answer is (C)"}

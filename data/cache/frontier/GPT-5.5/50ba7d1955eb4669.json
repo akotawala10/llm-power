@@ -1,0 +1,1 @@
+{"doc_id": "50ba7d1955eb4669", "model": "GPT-5.5", "category": "engineering", "pred": "C", "truth": "I", "score": 0, "response": "Both the ALU and the control section of the CPU use **registers** as special-purpose storage locations for holding data, instructions, addresses, and intermediate results.\n\nthe answer is (C)"}

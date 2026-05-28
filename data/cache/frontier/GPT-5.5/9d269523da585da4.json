@@ -1,0 +1,1 @@
+{"doc_id": "9d269523da585da4", "model": "GPT-5.5", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "Since \\(A\\) and \\(B\\) are independent events,\n\n\\[\nP(A \\cap B) = P(A)P(B)\n\\]\n\n\\[\nP(A \\cap B) = 0.7 \\times 0.2 = 0.14\n\\]\n\nthe answer is (G)"}

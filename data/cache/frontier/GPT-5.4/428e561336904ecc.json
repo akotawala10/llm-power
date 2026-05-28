@@ -1,0 +1,1 @@
+{"doc_id": "428e561336904ecc", "model": "GPT-5.4", "category": "math", "pred": "B", "truth": "B", "score": 1, "response": "Compute \\(123 \\div 8\\).\n\nSince \\(8 \\times 15 = 120\\), the remainder is \\(123 - 120 = 3\\).\n\nSo \\(123/8 = 15\\) remainder \\(3\\).\n\nthe answer is (B)"}

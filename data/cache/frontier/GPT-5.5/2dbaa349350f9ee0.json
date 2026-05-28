@@ -1,0 +1,1 @@
+{"doc_id": "2dbaa349350f9ee0", "model": "GPT-5.5", "category": "business", "pred": "J", "truth": "J", "score": 1, "response": "A chain discount of 25-10-5% means the discounts are applied successively:\n\nNet price factor = \\(0.75 \\times 0.90 \\times 0.95 = 0.64125\\)\n\nEquivalent discount = \\(1 - 0.64125 = 0.35875 = 35.875\\%\\)\n\nthe answer is (J)"}

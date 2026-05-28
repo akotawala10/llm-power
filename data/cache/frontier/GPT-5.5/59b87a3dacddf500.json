@@ -1,0 +1,1 @@
+{"doc_id": "59b87a3dacddf500", "model": "GPT-5.5", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "Compute multiplication and division from left to right:\n\n\\(4 \\div 2 \\cdot 2 = 2 \\cdot 2 = 4\\)\n\nThen add and subtract:\n\n\\(4 + 8 - 4 = 8\\)\n\nthe answer is (G)"}

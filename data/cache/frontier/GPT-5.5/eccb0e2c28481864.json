@@ -1,0 +1,1 @@
+{"doc_id": "eccb0e2c28481864", "model": "GPT-5.5", "category": "engineering", "pred": "H", "truth": "H", "score": 1, "response": "Ferromagnetic materials exhibit domains, hysteresis, and saturation, so the magnetisation does not vary directly proportional to the applied magnetic field. Therefore, the relationship is non-linear.\n\nthe answer is (H)"}

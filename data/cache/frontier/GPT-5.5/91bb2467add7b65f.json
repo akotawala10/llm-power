@@ -1,0 +1,1 @@
+{"doc_id": "91bb2467add7b65f", "model": "GPT-5.5", "category": "health", "pred": "I", "truth": "I", "score": 1, "response": "For two specific alleles with frequencies 0.2 and 0.2, the probability of an individual carrying both alleles as a heterozygous genotype is:\n\n\\(2pq = 2(0.2)(0.2) = 0.08\\)\n\nthe answer is (I)"}

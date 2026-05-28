@@ -1,0 +1,1 @@
+{"doc_id": "655e40817138a071", "model": "GPT-5.5", "category": "business", "pred": "G", "truth": "G", "score": 1, "response": "For 18% compounded quarterly, the effective annual rate is:\n\n\\[\n\\left(1+\\frac{0.18}{4}\\right)^4 - 1\n= (1.045)^4 - 1\n\\approx 0.1925\n\\]\n\nSo the effective rate is **0.1925**. The answer is (G)."}

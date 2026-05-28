@@ -1,0 +1,1 @@
+{"doc_id": "9b6d4a8af04d3662", "model": "GPT-5.4", "category": "physics", "pred": "E", "truth": "E", "score": 1, "response": "A step-up transformer increases the voltage while correspondingly decreasing the current, ideally without changing power.\n\nSo the correct choice is **voltage**.\n\nthe answer is **(E)**"}

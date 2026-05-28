@@ -1,0 +1,1 @@
+{"doc_id": "0e8b6bde213b3bf9", "model": "GPT-5.5", "category": "math", "pred": "B", "truth": "B", "score": 1, "response": "\\(1{,}248 \\div 7\\):\n\n\\(7 \\times 178 = 1{,}246\\)\n\n\\(1{,}248 - 1{,}246 = 2\\)\n\nSo the quotient is \\(178\\) remainder \\(2\\), the answer is (B)"}

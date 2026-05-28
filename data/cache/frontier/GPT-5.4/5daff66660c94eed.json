@@ -1,0 +1,1 @@
+{"doc_id": "5daff66660c94eed", "model": "GPT-5.4", "category": "math", "pred": "D", "truth": "D", "score": 1, "response": "March has 31 days, and \\(31 \\equiv 3 \\pmod{7}\\), so April 1 is 3 days after March 1.\n\nIn 2011, March 1 was a Tuesday, so 3 days later is Friday.\n\nthe answer is (D)"}

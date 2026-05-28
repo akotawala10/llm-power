@@ -1,0 +1,1 @@
+{"doc_id": "3fd5115f4a13a7c9", "model": "GPT-5.5", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "The list includes every integer from 25 through 100, inclusive.\n\nNumber of terms:\n\n\\[\n100 - 25 + 1 = 76\n\\]\n\nSo the answer is (I)."}

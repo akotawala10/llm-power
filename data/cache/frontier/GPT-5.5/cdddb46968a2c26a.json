@@ -1,0 +1,1 @@
+{"doc_id": "cdddb46968a2c26a", "model": "GPT-5.5", "category": "physics", "pred": "C", "truth": "C", "score": 1, "response": "Let's think step by step. Convert the mass to kilograms: 100 grams = 0.100 kg. Using Newton\u2019s second law, \\(F = ma\\), so\n\n\\[\na = \\frac{F}{m} = \\frac{0.20}{0.100} = 2.0 \\text{ m/sec}^2\n\\]\n\nthe answer is (C)"}

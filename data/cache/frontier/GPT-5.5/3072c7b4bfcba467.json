@@ -1,0 +1,1 @@
+{"doc_id": "3072c7b4bfcba467", "model": "GPT-5.5", "category": "business", "pred": "J", "truth": "H", "score": 0, "response": "The annual premium is $37. If the policy is canceled after 33 days, the unused portion is:\n\n365 \u2212 33 = 332 days\n\nRefund = $37 \u00d7 (332 / 365) \u2248 $33.70\n\nthe answer is (J)"}

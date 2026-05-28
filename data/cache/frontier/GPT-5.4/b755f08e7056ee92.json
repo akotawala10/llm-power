@@ -1,0 +1,1 @@
+{"doc_id": "b755f08e7056ee92", "model": "GPT-5.4", "category": "business", "pred": "C", "truth": "C", "score": 1, "response": "Coverage needed = 70% of $500,000 = $350,000.\n\nPremium rate = $0.50 per $100 of coverage.\n\nNumber of $100 units in $350,000:\n350,000 / 100 = 3,500\n\nAnnual premium:\n3,500 \u00d7 0.50 = $1,750\n\nthe answer is (C)"}

@@ -1,0 +1,1 @@
+{"doc_id": "8dd8c2b99d5f8288", "model": "GPT-5.4", "category": "business", "pred": "D", "truth": "D", "score": 1, "response": "A 37.5% markup on cost means:\n\nselling price = cost \u00d7 1.375\n\nGiven selling price inventory = 5954, then:\n\ncost = 5954 / 1.375 = 4330.18\n\nSo the correct choice is **(D)**, the answer is (D)"}

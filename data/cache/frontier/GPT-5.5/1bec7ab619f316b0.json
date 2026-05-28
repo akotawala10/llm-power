@@ -1,0 +1,1 @@
+{"doc_id": "1bec7ab619f316b0", "model": "GPT-5.5", "category": "business", "pred": "F", "truth": "F", "score": 1, "response": "For a simple interest loan:\n\n- Principal = $150  \n- Annual interest rate = 6% = 0.06  \n- Time = 90 days = 90/360 = 1/4 year  \n\nInterest = 150 \u00d7 0.06 \u00d7 1/4 = $2.25  \n\nAmount due = 150 + 2.25 = $152.25  \n\nthe answer is (F)"}

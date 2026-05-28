@@ -1,0 +1,1 @@
+{"doc_id": "3c02ecb253356c82", "model": "GPT-5.5", "category": "business", "pred": "J", "truth": "J", "score": 1, "response": "Interest = Principal \u00d7 Rate \u00d7 Time.\n\nHere, $12 = $1,200 \u00d7 Rate \u00d7 (90/360)\n\nSo, Rate = 12 / (1200 \u00d7 0.25) = 12 / 300 = 0.04 = 4%.\n\nthe answer is (J)"}

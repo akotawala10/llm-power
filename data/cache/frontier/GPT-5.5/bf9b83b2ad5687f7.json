@@ -1,0 +1,1 @@
+{"doc_id": "bf9b83b2ad5687f7", "model": "GPT-5.5", "category": "physics", "pred": "E", "truth": "E", "score": 1, "response": "The vertical motion determines the height. Since it is thrown horizontally, its initial vertical velocity is 0.\n\n\\[\nh=\\frac{1}{2}gt^2=\\frac{1}{2}(9.8)(2.0)^2=19.6\\text{ m}\n\\]\n\nthe answer is (E)"}

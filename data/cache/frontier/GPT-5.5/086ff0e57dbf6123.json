@@ -1,0 +1,1 @@
+{"doc_id": "086ff0e57dbf6123", "model": "GPT-5.5", "category": "physics", "pred": "D", "truth": "D", "score": 1, "response": "Escape velocity from the Moon\u2019s surface is\n\n\\[\nv_e=\\sqrt{\\frac{2GM}{R}}\n\\]\n\nUsing known Moon values, this is approximately:\n\n\\[\nv_e \\approx 2.38 \\text{ km/s} = 2380 \\text{ m/s}\n\\]\n\nSo the answer is (D)"}

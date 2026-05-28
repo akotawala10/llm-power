@@ -1,0 +1,1 @@
+{"doc_id": "698614d7e251f9c0", "model": "GPT-5.5", "category": "business", "pred": "I", "truth": "I", "score": 1, "response": "Interest = Principal \u00d7 Rate \u00d7 Time\n\nPrincipal = $3,000  \nRate = 10.5% = 0.105  \nTime = 180 days = 1/2 year\n\nInterest = 3000 \u00d7 0.105 \u00d7 0.5 = $157.50\n\nthe answer is (I)"}

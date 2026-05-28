@@ -1,0 +1,1 @@
+{"doc_id": "a9c9b93acfaf92e4", "model": "GPT-5.5", "category": "engineering", "pred": "A", "truth": "A", "score": 1, "response": "A DC potentiometer uses a null-balance method. At balance, no current is drawn from the circuit/source being measured, so it does not load the circuit and gives a more accurate voltage measurement than a voltmeter.\n\nthe answer is (A)"}

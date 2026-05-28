@@ -1,0 +1,5 @@
+task,n_prompts,n_fully_paired,n_models
+harness_arc_challenge_25,1172,1172,5
+harness_hellaswag_10,10042,10042,5
+harness_winogrande_5,1267,1267,5
+harness_gsm8k_5,1319,1319,5

@@ -1,0 +1,1 @@
+{"doc_id": "d9050bbc9b93c021", "model": "GPT-5.5", "category": "physics", "pred": "F", "truth": "F", "score": 1, "response": "The beat frequency is the absolute difference between the two sound frequencies:\n\n\\[\nf_{\\text{beat}} = |504 - 500| = 4 \\text{ Hz}\n\\]\n\nSo the answer is (F)."}

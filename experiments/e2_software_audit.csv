@@ -1,0 +1,5 @@
+calculator,convention,per_arm,after_1mrho,matches
+"Cohen 1988, Eq.~6.3.2",$K/h^2$,736,515,$n_h$
+\texttt{llm\_power.parametric\_required\_n\_proportions},$K/h^2$,736,515,$n_h$
+\texttt{statsmodels.NormalIndPower},$2K/h^2$,1471,1030,$n^\star$
+\texttt{llm\_power.parametric\_required\_n\_paired\_binary},$\mathrm{Var}(\Delta)/\delta^2$,--,1028,$n^\star$

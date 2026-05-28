@@ -1,0 +1,1 @@
+{"doc_id": "3be586e234bede4e", "model": "GPT-5.5", "category": "math", "pred": "E", "truth": "E", "score": 1, "response": "Divide both sides by \\(-2.3\\):\n\n\\[\ny=\\frac{-17.02}{-2.3}=7.4\n\\]\n\nCheck:\n\n\\[\n-2.3(7.4)=-17.02\n\\]\n\nSo the answer is (E)."}

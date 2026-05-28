@@ -1,0 +1,1 @@
+{"doc_id": "fcb916cce7eaa38c", "model": "GPT-5.5", "category": "business", "pred": "J", "truth": "J", "score": 1, "response": "For a discount loan, the bank deducts the interest in advance.\n\nInterest deducted = $4,000 \u00d7 6% \u00d7 (90/360)  \n= $4,000 \u00d7 0.06 \u00d7 0.25  \n= $60\n\nAmount Mr. Stone actually receives = $4,000 \u2212 $60 = $3,940.\n\nthe answer is (J)"}

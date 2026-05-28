@@ -1,0 +1,1 @@
+{"doc_id": "52c35c72ea1cb1e0", "model": "GPT-5.4", "category": "other", "pred": "E", "truth": "E", "score": 1, "response": "A dryer set to run for a fixed 30 minutes operates without measuring the actual dryness of the clothes and without adjusting based on output. That means it does not use feedback, so it is an **open-loop** control system.\n\nthe answer is (E)"}

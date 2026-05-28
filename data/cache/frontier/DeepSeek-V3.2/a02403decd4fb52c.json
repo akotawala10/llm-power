@@ -1,0 +1,1 @@
+{"doc_id": "a02403decd4fb52c", "model": "DeepSeek-V3.2", "category": "math", "pred": "H", "truth": "H", "score": 1, "response": "We have 4 distinct letters: I, O, W, A.  \nWe want 4-letter codes with no repetition.  \n\nNumber of ways to arrange 4 distinct letters = \\(4! = 24\\).  \n\nThe answer is (H)."}

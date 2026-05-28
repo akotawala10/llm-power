@@ -1,0 +1,1 @@
+{"doc_id": "947c9f4b9c424140", "model": "GPT-5.4", "category": "computer science", "pred": "F", "truth": "D", "score": 0, "response": "Overfitting is more likely with a small training set, so Statement 1 is True.\n\nOverfitting is generally more likely when the hypothesis space is large, not small, so Statement 2 is False.\n\nTherefore, the answer is (F)"}

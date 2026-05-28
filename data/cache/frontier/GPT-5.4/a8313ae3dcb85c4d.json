@@ -1,0 +1,1 @@
+{"doc_id": "a8313ae3dcb85c4d", "model": "GPT-5.4", "category": "math", "pred": "C", "truth": "C", "score": 1, "response": "From the survey, candidate A gets \\(450/1000 = 0.45\\) of the votes.\n\nPredicted votes out of \\(220{,}000\\):\n\\[\n0.45 \\times 220{,}000 = 99{,}000\n\\]\n\nSo the correct choice is **(C)**, the answer is (C)"}

@@ -1,0 +1,1 @@
+{"doc_id": "7efbb8c1ce2edd70", "model": "GPT-5.5", "category": "economics", "pred": "F", "truth": "F", "score": 1, "response": "The fitted regression line gives the predicted value of \\(y_t\\) using the estimated intercept and slope:\n\n\\[\n\\hat{y}_t = \\hat{\\alpha} + \\hat{\\beta}x_t\n\\]\n\nIt does not include the error term or residual. Therefore, the answer is (F)."}

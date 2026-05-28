@@ -1,0 +1,1 @@
+{"doc_id": "5c22b0cfb9190be9", "model": "GPT-5.5", "category": "physics", "pred": "G", "truth": "G", "score": 1, "response": "Using Ohm\u2019s law:\n\n\\[\nI = \\frac{V}{R}\n\\]\n\n\\[\nI = \\frac{120\\ \\text{V}}{240\\ \\Omega} = 0.5\\ \\text{A}\n\\]\n\nSo the current is 0.5 ampere, the answer is (G)"}

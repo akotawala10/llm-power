@@ -1,0 +1,1 @@
+{"doc_id": "3d5de1f2bf2f5453", "model": "GPT-5.5", "category": "computer science", "pred": "H", "truth": "H", "score": 1, "response": "Mutation-based fuzzing starts with existing inputs and creates new test cases by modifying/mutating those prior inputs.\n\nthe answer is (H)"}

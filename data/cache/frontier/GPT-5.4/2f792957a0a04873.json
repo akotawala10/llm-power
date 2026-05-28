@@ -1,0 +1,1 @@
+{"doc_id": "2f792957a0a04873", "model": "GPT-5.4", "category": "computer science", "pred": "A", "truth": "A", "score": 1, "response": "In security, the standard types of scanning are:\n\n- port scanning\n- network scanning\n- vulnerability scanning\n\nThis matches **(A) Network, vulnerability, and port**.\n\nthe answer is **(A)**"}

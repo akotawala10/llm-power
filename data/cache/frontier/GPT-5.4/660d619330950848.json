@@ -1,0 +1,1 @@
+{"doc_id": "660d619330950848", "model": "GPT-5.4", "category": "economics", "pred": "E", "truth": "E", "score": 1, "response": "Use the spending multiplier:\n\n\\[\nk=\\frac{1}{1-MPC}=\\frac{1}{1-0.90}=\\frac{1}{0.10}=10\n\\]\n\nThen the total shift in aggregate demand is:\n\n\\[\n\\Delta AD = k \\times \\Delta I = 10 \\times 100 = 1000\n\\]\n\nSo the answer is (E)."}

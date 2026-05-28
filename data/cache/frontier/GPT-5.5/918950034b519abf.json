@@ -1,0 +1,1 @@
+{"doc_id": "918950034b519abf", "model": "GPT-5.5", "category": "computer science", "pred": "D", "truth": "D", "score": 1, "response": "The number of hidden nodes strongly affects the capacity of a neural network. Too few hidden nodes can cause underfitting/high bias, while too many hidden nodes can increase the risk of overfitting/high variance.\n\nthe answer is (D)"}

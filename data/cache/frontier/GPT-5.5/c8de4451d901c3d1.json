@@ -1,0 +1,1 @@
+{"doc_id": "c8de4451d901c3d1", "model": "GPT-5.5", "category": "business", "pred": "F", "truth": "F", "score": 1, "response": "A 30% markdown on $47.50 means the sale price is 70% of the original:\n\n$47.50 \u00d7 0.70 = $33.25\n\nThen add 6% sales tax:\n\n$33.25 \u00d7 1.06 = $35.245 \u2248 $35.25\n\nthe answer is (F)"}

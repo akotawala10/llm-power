@@ -1,0 +1,1 @@
+{"doc_id": "7d13ac7b37cb4828", "model": "GPT-5.4", "category": "physics", "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}", "score": null}

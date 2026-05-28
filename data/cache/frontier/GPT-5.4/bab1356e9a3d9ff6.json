@@ -1,0 +1,1 @@
+{"doc_id": "bab1356e9a3d9ff6", "model": "GPT-5.4", "category": "health", "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}", "score": null}

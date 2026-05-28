@@ -1,0 +1,1 @@
+{"doc_id": "a02403decd4fb52c", "model": "GPT-5.5", "category": "math", "pred": "H", "truth": "H", "score": 1, "response": "There are 4 distinct letters: I, O, W, A. Since the letters may not be repeated and the code words are four letters long, we arrange all 4 letters.\n\nNumber of possible code words:\n\n\\[\n4! = 4 \\times 3 \\times 2 \\times 1 = 24\n\\]\n\nthe answer is (H)"}

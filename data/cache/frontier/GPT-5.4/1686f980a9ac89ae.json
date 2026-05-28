@@ -1,0 +1,1 @@
+{"doc_id": "1686f980a9ac89ae", "model": "GPT-5.4", "category": "engineering", "pred": "C", "truth": "C", "score": 1, "response": "In a dynamometer wattmeter, the moving coil is the pressure coil. It is connected across the supply, so to keep the current through it small, its resistance should be high.\n\nTherefore, the answer is (C)"}

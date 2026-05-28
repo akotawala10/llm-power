@@ -1,0 +1,6 @@
+task,n_close_pairs,n_underpowered,fraction_underpowered,bs_median,bs_lo,bs_hi
+ARC-Challenge,3,3,1.0,1.0,1.0,1.0
+HellaSwag,1,1,1.0,1.0,1.0,1.0
+Winogrande,3,3,1.0,1.0,1.0,1.0
+GSM8K,0,0,,,,
+POOLED,7,7,1.0,1.0,1.0,1.0

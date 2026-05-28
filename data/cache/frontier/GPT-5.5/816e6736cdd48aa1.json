@@ -1,0 +1,1 @@
+{"doc_id": "816e6736cdd48aa1", "model": "GPT-5.5", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "Let\u2019s add the gains and losses:\n\n- Monday: \\(-14\\)\n- Tuesday: \\(+18\\)\n- Wednesday: \\(-6\\)\n- Thursday: \\(+7\\)\n\nTotal:  \n\\[\n-14 + 18 - 6 + 7 = 5\n\\]\n\nSo Lisa had a **$5 profit**.\n\nthe answer is (G)"}

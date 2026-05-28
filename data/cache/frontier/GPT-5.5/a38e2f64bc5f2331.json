@@ -1,0 +1,1 @@
+{"doc_id": "a38e2f64bc5f2331", "model": "GPT-5.5", "category": "math", "pred": "B", "truth": "E", "score": 0, "response": "Each basket has 3 apples, and Lucy has 24 apples total. If she makes \\(b\\) baskets, then the total number of apples is:\n\n\\[\nb \\times 3 = 24\n\\]\n\nSo the correct number sentence is \\(b \\times 3 = 24\\), the answer is (B)"}

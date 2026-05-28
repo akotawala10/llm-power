@@ -1,0 +1,1 @@
+{"doc_id": "7363c8bc413fa6c2", "model": "GPT-5.5", "category": "business", "pred": "H", "truth": "H", "score": 1, "response": "Open-to-buy = Planned sales + Planned markdowns + Planned ending inventory \u2212 Beginning inventory \u2212 Existing purchase commitments.\n\nSo:\n\n$22,000 + $2,000 + $36,000 \u2212 $42,000 \u2212 $6,000 = $12,000\n\nthe answer is (H)"}

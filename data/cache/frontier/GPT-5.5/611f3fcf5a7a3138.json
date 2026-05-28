@@ -1,0 +1,1 @@
+{"doc_id": "611f3fcf5a7a3138", "model": "GPT-5.5", "category": "math", "pred": "B", "truth": "B", "score": 1, "response": "Each die has probability \\( \\frac{1}{2} \\) of showing an even number. For exactly 2 of 4 dice to be even:\n\n\\[\n\\binom{4}{2}\\left(\\frac12\\right)^2\\left(\\frac12\\right)^2\n= 6 \\cdot \\frac{1}{16}\n= \\frac{3}{8}\n\\]\n\nthe answer is (B)"}

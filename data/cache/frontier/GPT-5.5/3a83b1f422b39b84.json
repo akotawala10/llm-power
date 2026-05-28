@@ -1,0 +1,1 @@
+{"doc_id": "3a83b1f422b39b84", "model": "GPT-5.5", "category": "engineering", "pred": "B", "truth": "B", "score": 1, "response": "In a JK flip-flop, the toggle mode occurs when both inputs are HIGH:\n\n- J = 1\n- K = 1\n\nIn this condition, the output changes state on each clock pulse.\n\nthe answer is (B)"}

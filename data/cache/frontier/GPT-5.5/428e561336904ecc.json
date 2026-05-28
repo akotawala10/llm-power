@@ -1,0 +1,1 @@
+{"doc_id": "428e561336904ecc", "model": "GPT-5.5", "category": "math", "pred": "B", "truth": "B", "score": 1, "response": "123 divided by 8: since \\(8 \\times 15 = 120\\), and \\(123 - 120 = 3\\), we get \\(123 / 8 = 15\\) remainder \\(3\\). Therefore, the answer is (B)"}

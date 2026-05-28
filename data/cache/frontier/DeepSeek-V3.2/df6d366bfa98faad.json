@@ -1,0 +1,1 @@
+{"doc_id": "df6d366bfa98faad", "model": "DeepSeek-V3.2", "category": "math", "pred": "D", "truth": "D", "score": 1, "response": "Let\u2019s go step by step.  \n\nWe are given:  \n0.32 g = ___ cg  \n\nRecall:  \n1 g = 100 cg (centigrams)  \n\nSo:  \n0.32 g = 0.32 \u00d7 100 cg = 32 cg  \n\nThat matches option (D).  \n\n**The answer is (D).**"}

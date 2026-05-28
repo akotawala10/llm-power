@@ -1,0 +1,1 @@
+{"doc_id": "3be586e234bede4e", "model": "GPT-5.4", "category": "math", "pred": "E", "truth": "E", "score": 1, "response": "To solve\n\\[\n-17.02=-2.3y,\n\\]\ndivide both sides by \\(-2.3\\):\n\\[\ny=\\frac{-17.02}{-2.3}=\\frac{17.02}{2.3}=7.4.\n\\]\n\nCheck:\n\\[\n-2.3(7.4)=-17.02\n\\]\nwhich is correct.\n\nthe answer is (E)"}

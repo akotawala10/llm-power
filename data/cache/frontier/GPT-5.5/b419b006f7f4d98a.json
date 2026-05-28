@@ -1,0 +1,1 @@
+{"doc_id": "b419b006f7f4d98a", "model": "GPT-5.5", "category": "chemistry", "pred": "A", "truth": "A", "score": 1, "response": "Assume 100 g of solution. Then:\n\n- NaOH = 50 g \u2192 moles = 50/40 = 1.25 mol\n- H\u2082O = 50 g \u2192 moles = 50/18 \u2248 2.78 mol\n\nMole fraction of NaOH:\n\n\\[\nX_{\\text{NaOH}}=\\frac{1.25}{1.25+2.78}\\approx 0.311\n\\]\n\nthe answer is (A)"}

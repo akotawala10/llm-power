@@ -1,0 +1,1 @@
+{"doc_id": "f21eb295f1691e7f", "model": "GPT-5.4", "category": "economics", "pred": "B", "truth": "B", "score": 1, "response": "GDP deflator \\(=\\frac{\\text{Nominal GDP}}{\\text{Real GDP}} \\times 100\\).\n\nSo,\n\\[\n\\frac{5000}{4000}\\times 100 = 1.25 \\times 100 = 125\n\\]\n\nSo the correct choice is **(B)**, the answer is (B)"}

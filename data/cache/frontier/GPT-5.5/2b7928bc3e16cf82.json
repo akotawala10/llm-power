@@ -1,0 +1,1 @@
+{"doc_id": "2b7928bc3e16cf82", "model": "GPT-5.5", "category": "computer science", "pred": "H", "truth": "H", "score": 1, "response": "K-fold cross-validation splits the data into K folds and trains/evaluates the model K times, each time using a different fold as the validation set. Therefore, its computational cost grows linearly with K.\n\nthe answer is (H)"}

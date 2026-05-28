@@ -1,0 +1,1 @@
+{"doc_id": "ec19b31e087136ab", "model": "GPT-5.5", "category": "physics", "pred": "J", "truth": "J", "score": 1, "response": "A step-up transformer increases the voltage from the primary coil to the secondary coil. In an ideal transformer, power is conserved, so when voltage increases, current decreases.\n\nTherefore, the answer is (J)"}

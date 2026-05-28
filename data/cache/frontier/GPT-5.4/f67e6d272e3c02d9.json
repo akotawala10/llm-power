@@ -1,0 +1,1 @@
+{"doc_id": "f67e6d272e3c02d9", "model": "GPT-5.4", "category": "law", "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}", "score": null}

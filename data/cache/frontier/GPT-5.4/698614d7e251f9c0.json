@@ -1,0 +1,1 @@
+{"doc_id": "698614d7e251f9c0", "model": "GPT-5.4", "category": "business", "pred": "I", "truth": "I", "score": 1, "response": "Use simple interest: \\( I = PRT \\).\n\n- \\( P = 3000 \\)\n- \\( R = 10.5\\% = 0.105 \\)\n- \\( T = 180 \\) days \\(= \\frac{180}{360} = 0.5\\) year\n\nSo:\n\n\\[\nI = 3000 \\times 0.105 \\times 0.5 = 157.50\n\\]\n\nthe answer is (I)"}

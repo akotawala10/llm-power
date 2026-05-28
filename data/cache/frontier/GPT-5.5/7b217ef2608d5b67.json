@@ -1,0 +1,1 @@
+{"doc_id": "7b217ef2608d5b67", "model": "GPT-5.5", "category": "math", "pred": "D", "truth": "D", "score": 1, "response": "A 10% discount on \\$110.99 is:\n\n\\[\n0.10 \\times 110.99 = 11.099\n\\]\n\nSubtract the discount:\n\n\\[\n110.99 - 11.099 = 99.891\n\\]\n\nRounded to the nearest cent, the cost is \\$99.89.\n\nthe answer is (D)"}

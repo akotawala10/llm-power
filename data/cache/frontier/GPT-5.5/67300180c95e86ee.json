@@ -1,0 +1,1 @@
+{"doc_id": "67300180c95e86ee", "model": "GPT-5.5", "category": "chemistry", "pred": "E", "truth": "E", "score": 1, "response": "1 liter is \\(1 \\text{ dm}^3\\), and since \\(1 \\text{ m} = 10 \\text{ dm}\\),\n\n\\[\n1 \\text{ m}^3 = (10 \\text{ dm})^3 = 1000 \\text{ dm}^3 = 1000 \\text{ liters}\n\\]\n\nthe answer is (E)"}

@@ -1,0 +1,1 @@
+{"doc_id": "c2f353179b853537", "model": "GPT-5.5", "category": "computer science", "pred": "H", "truth": "H", "score": 1, "response": "Any tree with \\(n > 1\\) vertices must have at least two leaves, and leaves are vertices of degree 1. Therefore, it is impossible for a tree on \\(n>1\\) labeled vertices to have no vertices of degree 1 or 2.\n\nthe answer is (H)"}

@@ -1,0 +1,1 @@
+{"doc_id": "b4e0c66c293f8f51", "model": "GPT-5.5", "category": "math", "pred": "A", "truth": "A", "score": 1, "response": "A number rounds to 47,000 to the nearest thousand if it is at least 46,500 and less than 47,500.  \n\n46,504 is in that range, so the answer is (A)."}

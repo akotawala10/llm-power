@@ -1,0 +1,1 @@
+{"doc_id": "52c35c72ea1cb1e0", "model": "GPT-5.5", "category": "other", "pred": "E", "truth": "E", "score": 1, "response": "A clothes dryer set to run for a fixed 30 minutes operates without measuring whether the clothes are actually dry. Since it does not use feedback from the output to adjust its operation, it is an open-loop control system. Therefore, the answer is (E)."}

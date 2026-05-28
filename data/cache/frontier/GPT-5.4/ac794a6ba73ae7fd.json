@@ -1,0 +1,1 @@
+{"doc_id": "ac794a6ba73ae7fd", "model": "GPT-5.4", "category": "business", "pred": "H", "truth": "H", "score": 1, "response": "The prepayment penalty is 3% of the remaining balance.\n\nRemaining balance = $7,000  \nPenalty = 0.03 \u00d7 7,000 = $210\n\nTotal amount to pay = $7,000 + $210 = $7,210\n\nthe answer is (H)"}

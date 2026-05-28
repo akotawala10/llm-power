@@ -1,0 +1,1 @@
+{"doc_id": "e5425df4ce4318ec", "model": "GPT-5.5", "category": "business", "pred": "H", "truth": "H", "score": 1, "response": "Bob can pay:\n\n\\[\n\\frac{15{,}000}{25{,}000} = 0.60\n\\]\n\nSo he pays **60 cents on the dollar**.\n\nFor a creditor with a $4,500 claim:\n\n\\[\n4{,}500 \\times 0.60 = 2{,}700\n\\]\n\nSo the creditor receives **$2,700**.\n\nthe answer is (H)"}

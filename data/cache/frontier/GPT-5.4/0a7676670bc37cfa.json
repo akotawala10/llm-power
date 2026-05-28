@@ -1,0 +1,1 @@
+{"doc_id": "0a7676670bc37cfa", "model": "GPT-5.4", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "To support the claim \u201cover 60 percent,\u201d the alternative hypothesis should be\n\n- \\(H_a: p > 0.60\\)\n\nThe null hypothesis must include equality and the complement:\n\n- \\(H_0: p \\le 0.60\\)\n\nThis matches choice **(G)**.\n\nthe answer is (G)"}

@@ -1,0 +1,1 @@
+{"doc_id": "b016c7dfc30b2e81", "model": "GPT-5.5", "category": "economics", "pred": "F", "truth": "F", "score": 1, "response": "For an autoregressive process to be stationary, the standard condition is that all roots of the AR characteristic equation lie outside the unit circle. Therefore, the answer is (F)."}

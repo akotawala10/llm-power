@@ -1,0 +1,1 @@
+{"doc_id": "9b6d4a8af04d3662", "model": "GPT-5.5", "category": "physics", "pred": "E", "truth": "E", "score": 1, "response": "A step-up transformer increases the voltage from the primary coil to the secondary coil. Ideally, it does not increase power or energy; current decreases correspondingly.\n\nthe answer is (E)"}

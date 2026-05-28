@@ -1,0 +1,1 @@
+{"doc_id": "e5425df4ce4318ec", "model": "GPT-5.4", "category": "business", "pred": "H", "truth": "H", "score": 1, "response": "Compute the payout rate:\n\n\\[\n\\frac{15{,}000}{25{,}000} = 0.6\n\\]\n\nSo Bob pays **60 cents on the dollar**.\n\nFor a creditor owed \\$4,500:\n\n\\[\n4500 \\times 0.6 = 2700\n\\]\n\nSo that creditor receives **\\$2,700**.\n\nthe answer is (H)"}

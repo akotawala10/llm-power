@@ -1,0 +1,1 @@
+{"doc_id": "0141cfa28992852f", "model": "GPT-5.5", "category": "business", "pred": "I", "truth": "I", "score": 1, "response": "Holding period return = (Ending value \u2212 Initial investment + Dividends) / Initial investment.\n\nSo:\n\n\\[\n\\frac{12{,}000 - 10{,}000 + 300}{10{,}000} = \\frac{2{,}300}{10{,}000} = 0.23\n\\]\n\nthe answer is (I)"}

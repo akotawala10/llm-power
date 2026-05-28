@@ -1,0 +1,11 @@
+{
+  "n_actual": 12032,
+  "n_pairs": 9,
+  "median_ratio_n_h_n_star": 0.5,
+  "min_ratio_n_h_n_star": 0.4997053624042428,
+  "max_ratio_n_h_n_star": 0.5011547344110855,
+  "median_deficit_mcnemar": 0.48080119680851063,
+  "max_deficit_mcnemar": 226.6559175531915,
+  "underpowered_fraction": 0.4444444444444444,
+  "underpowered_count": 4
+}

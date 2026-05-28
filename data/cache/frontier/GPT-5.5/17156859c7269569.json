@@ -1,0 +1,1 @@
+{"doc_id": "17156859c7269569", "model": "GPT-5.5", "category": "computer science", "pred": "J", "truth": "J", "score": 1, "response": "Out-of-distribution detection means identifying inputs that are unusual or different from the data distribution the model was trained on. This is commonly called anomaly detection.\n\nthe answer is (J)"}

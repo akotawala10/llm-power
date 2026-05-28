@@ -1,0 +1,1 @@
+{"doc_id": "680ad4a24530c468", "model": "GPT-5.4", "category": "chemistry", "pred": "E", "truth": "E", "score": 1, "response": "Molar mass of propane, \\( \\mathrm{C_3H_8} \\):\n\n\\[\n3(12) + 8(1) = 36 + 8 = 44\\ \\text{g/mol}\n\\]\n\nMoles:\n\n\\[\nn = \\frac{6.2}{44} \\approx 0.141\\ \\text{mol}\n\\]\n\nThis is \\(1.4 \\times 10^{-1}\\) mol.\n\nthe answer is (E)"}

@@ -1,0 +1,1 @@
+{"doc_id": "dcef9dd0b3a2ec64", "model": "GPT-5.4", "category": "business", "pred": "J", "truth": "B", "score": 0, "response": "Markdown amount = $2.25 - $2.00 = $0.25.\n\nPercent markdown = $0.25 / $2.25 = 1/9 \u2248 0.1111 = 11.11%.\n\nClosest option is 11%.\n\nthe answer is (J)"}

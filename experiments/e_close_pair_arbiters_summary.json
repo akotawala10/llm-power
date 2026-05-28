@@ -1,0 +1,8 @@
+{
+  "n_pairs": 7,
+  "n_all_agree": 6,
+  "n_fail_to_reject_all": 6,
+  "n_any_reject": 1,
+  "alpha": 0.05,
+  "close_threshold": 0.02
+}

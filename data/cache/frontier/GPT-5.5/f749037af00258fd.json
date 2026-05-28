@@ -1,0 +1,1 @@
+{"doc_id": "f749037af00258fd", "model": "GPT-5.5", "category": "computer science", "pred": "B", "truth": "B", "score": 1, "response": "SQL injection is prevented by properly handling user input before it becomes part of an SQL query. Among the given options, the best choice is to escape queries.\n\nthe answer is (B)"}

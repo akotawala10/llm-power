@@ -1,0 +1,1 @@
+{"doc_id": "4856e1248ae8fae1", "model": "GPT-5.5", "category": "business", "pred": "I", "truth": "I", "score": 1, "response": "Book value after 3 years using declining balance depreciation:\n\n\\(1200 \\times (1 - 0.20)^3 = 1200 \\times 0.8^3 = 1200 \\times 0.512 = 614.40\\)\n\nSo, the answer is (I)"}

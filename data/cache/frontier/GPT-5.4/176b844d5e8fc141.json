@@ -1,0 +1,1 @@
+{"doc_id": "176b844d5e8fc141", "model": "GPT-5.4", "category": "computer science", "pred": "D", "truth": "D", "score": 1, "response": "`%` is evaluated before `+`.\n\n- `3 % 3 = 0`\n- `1 + 0 = 1`\n\nthe answer is (D)"}

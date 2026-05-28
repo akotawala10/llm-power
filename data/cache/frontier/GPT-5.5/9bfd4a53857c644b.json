@@ -1,0 +1,1 @@
+{"doc_id": "9bfd4a53857c644b", "model": "GPT-5.5", "category": "math", "pred": "C", "truth": "C", "score": 1, "response": "3 \u00d7 (4 \u00d7 7) = 3 \u00d7 28 = 84 shirts.\n\nWe can also group the boxes and packages first:\n\n3 \u00d7 4 = 12 total packages, and each package has 7 shirts, so:\n\n12 \u00d7 7 = 84 shirts.\n\nthe answer is (C)"}

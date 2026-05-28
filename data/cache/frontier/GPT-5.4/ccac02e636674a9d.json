@@ -1,0 +1,1 @@
+{"doc_id": "ccac02e636674a9d", "model": "GPT-5.4", "category": "math", "pred": "J", "truth": "J", "score": 1, "response": "Order the data: 13, 18, 23, 25, 29, 32.\n\nThere are 6 numbers, so the median is the average of the 3rd and 4th numbers:\n\\[\n\\frac{23+25}{2} = 24\n\\]\n\nthe answer is (J)"}

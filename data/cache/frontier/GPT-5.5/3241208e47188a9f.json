@@ -1,0 +1,1 @@
+{"doc_id": "3241208e47188a9f", "model": "GPT-5.5", "category": "math", "pred": "J", "truth": "J", "score": 1, "response": "The mean is the total of all scores divided by the number of scores.\n\nThere are 10 scores, and increasing one score by 40 increases the total by 40. So the mean increases by:\n\n\\[\n\\frac{40}{10} = 4\n\\]\n\nTherefore, the answer is (J)"}

@@ -1,0 +1,1 @@
+{"doc_id": "2361dbbb50b7d0d1", "model": "GPT-5.5", "category": "computer science", "pred": "F", "truth": "F", "score": 1, "response": "The program should initialize `SUM` to 0, loop through all `N` elements of `X`, add each `X(I)` to `SUM`, and compute:\n\n`AVG = SUM / FLOAT(N)`\n\nOption (F) does exactly this using FORTRAN-style syntax.\n\nthe answer is (F)"}

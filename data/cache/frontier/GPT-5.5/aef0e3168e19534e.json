@@ -1,0 +1,1 @@
+{"doc_id": "aef0e3168e19534e", "model": "GPT-5.5", "category": "math", "pred": "E", "truth": "E", "score": 1, "response": "By Fermat\u2019s Little Theorem, if \\(p\\) is prime and \\(a\\) is an integer, then\n\n\\[\na^p \\equiv a \\pmod p.\n\\]\n\nTherefore,\n\n\\[\na^p - a \\equiv 0 \\pmod p.\n\\]\n\nSo the answer is (E)"}

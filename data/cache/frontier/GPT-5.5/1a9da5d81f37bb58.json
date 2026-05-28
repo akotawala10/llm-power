@@ -1,0 +1,1 @@
+{"doc_id": "1a9da5d81f37bb58", "model": "GPT-5.5", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "Compute the expression:\n\n\\[\n-16 + 13 + (-33)\n\\]\n\nFirst,\n\n\\[\n-16 + 13 = -3\n\\]\n\nThen,\n\n\\[\n-3 + (-33) = -36\n\\]\n\nSo the answer is (I)."}

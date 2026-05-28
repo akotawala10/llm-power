@@ -1,0 +1,1 @@
+{"doc_id": "c319b5440c1a6b88", "model": "GPT-5.5", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "\\(5! = 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 120.\\)\n\nThe odd factors of 120 come from removing all factors of 2:\n\n\\[\n120 = 2^3 \\cdot 15\n\\]\n\nSo the greatest odd factor is \\(15\\).\n\nthe answer is (I)"}

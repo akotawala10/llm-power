@@ -1,0 +1,1 @@
+{"doc_id": "5c14c138d1c60c41", "model": "GPT-5.5", "category": "computer science", "pred": "E", "truth": "J", "score": 0, "response": "Brute-force attacks against access credentials occur where user authentication and login services are handled, which is typically the **Application layer** of the OSI model.\n\nthe answer is (E)"}

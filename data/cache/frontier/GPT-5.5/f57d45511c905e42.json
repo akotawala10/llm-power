@@ -1,0 +1,1 @@
+{"doc_id": "f57d45511c905e42", "model": "GPT-5.5", "category": "math", "pred": "I", "truth": "I", "score": 1, "response": "Since XY is a midsegment of triangle RST, it is parallel to ST and has half the length of ST.\n\nGiven:\n\n\\[\nXY = 7\n\\]\n\nSo:\n\n\\[\nST = 2 \\cdot XY = 2 \\cdot 7 = 14\n\\]\n\nThus the correct choice is (I), so the answer is (I)"}

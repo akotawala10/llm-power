@@ -1,0 +1,1 @@
+{"doc_id": "bc53bd4c0fa148e3", "model": "GPT-5.4", "category": "chemistry", "pred": "G", "truth": "G", "score": 1, "response": "Rate is defined as change in concentration per unit time, so its units are always concentration/time = mol L^-1 s^-1.\n\nTherefore, the answer is (G)"}

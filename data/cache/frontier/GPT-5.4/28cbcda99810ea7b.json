@@ -1,0 +1,1 @@
+{"doc_id": "28cbcda99810ea7b", "model": "GPT-5.4", "category": "math", "pred": "F", "truth": "F", "score": 1, "response": "To round 836,527 to the nearest ten thousand, look at the thousands digit.\n\n- Ten-thousands digit: 3\n- Thousands digit: 6\n\nSince 6 is at least 5, round the 3 up to 4.\n\nSo:\n836,527 \u2248 840,000\n\nthe answer is (F)"}

@@ -1,0 +1,1 @@
+{"doc_id": "4657785c2c59cdb4", "model": "GPT-5.5", "category": "math", "pred": "G", "truth": "G", "score": 1, "response": "\\[\n\\left(\\frac{1}{a}\\right)^4 \\cdot 2 \\cdot a^4\n= \\frac{1}{a^4}\\cdot 2 \\cdot a^4\n= 2\n\\]\n\nAlso,\n\n\\[\na^{2+1-3}=a^0=1\n\\]\n\nSo the total is\n\n\\[\n2+1=3\n\\]\n\nthe answer is (G)"}

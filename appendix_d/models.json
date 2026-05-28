@@ -1,0 +1,54 @@
+{
+  "_comment": "Appendix D frontier-panel call metadata. Endpoint URLs are intentionally redacted because they identify private Azure resources; the deployment names and API versions are sufficient for a reader to recreate the panel on their own Azure account. Call window is the first/last cache-file modification time (per data/cache/frontier/<model>/*.json). The paper text rounds the snapshot date to 2026-05-09.",
+  "evaluation_window": "2026-05-07 to 2026-05-08 (local)",
+  "snapshot_date_in_paper": "2026-05-09",
+  "benchmark": "MMLU-Pro (test split)",
+  "subsample_seed": 42,
+  "subsample_size": 3000,
+  "items_per_model_attempted": 2985,
+  "all_four_scored_N": 1350,
+  "shots": 5,
+  "prompt_protocol": "5-shot chain-of-thought; per-category shots from MMLU-Pro validation split (lm-evaluation-harness mmlu_pro convention)",
+  "models": [
+    {
+      "alias": "GPT-5.5",
+      "provider": "Azure OpenAI",
+      "deployment_name": "gpt-5.5",
+      "model_identifier": "gpt-5.5",
+      "endpoint": "redacted; private Azure Cognitive Services resource (East US 2)",
+      "api_version": "2025-04-01-preview",
+      "first_call_local": "2026-05-07 06:26",
+      "last_call_local": "2026-05-08 09:21"
+    },
+    {
+      "alias": "GPT-5.4",
+      "provider": "Azure OpenAI",
+      "deployment_name": "gpt-5.4",
+      "model_identifier": "gpt-5.4",
+      "endpoint": "redacted; private Azure Cognitive Services resource",
+      "api_version": "2025-04-01-preview",
+      "first_call_local": "2026-05-07 06:26",
+      "last_call_local": "2026-05-08 08:42"
+    },
+    {
+      "alias": "DeepSeek-V3.2",
+      "provider": "Azure AI Foundry",
+      "deployment_name": "DeepSeek-V3.2-2",
+      "model_identifier": "DeepSeek-V3.2",
+      "endpoint": "redacted; private Azure AI Foundry deployment",
+      "api_version": "2024-05-01-preview",
+      "first_call_local": "2026-05-07 06:26",
+      "last_call_local": "2026-05-08 09:49"
+    },
+    {
+      "alias": "Llama-4-Maverick",
+      "provider": "Azure AI Foundry",
+      "deployment_name": "Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "model_identifier": "Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "endpoint": "redacted; private Azure AI Foundry deployment",
+      "api_version": "2024-05-01-preview",
+      "first_call_local": "2026-05-07 06:27",
+      "last_call_local": "2026-05-08 10:07"
+    }
+  ]
+}

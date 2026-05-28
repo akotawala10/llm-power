@@ -1,0 +1,1 @@
+{"doc_id": "bc38a8856a21d132", "model": "GPT-5.5", "category": "physics", "pred": "A", "truth": "A", "score": 1, "response": "Work done by an electrical source is\n\n\\[\nW = qV\n\\]\n\nHere, \\(q = 1\\,\\text{C}\\) and \\(V = 100\\,\\text{V}\\), so\n\n\\[\nW = (1)(100) = 100\\,\\text{J}\n\\]\n\nThis is done each second, matching the 100-W bulb. Therefore, the answer is (A)"}

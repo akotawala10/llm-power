@@ -1,0 +1,1 @@
+{"doc_id": "d2b30dda26725cc8", "model": "GPT-5.5", "category": "business", "pred": "I", "truth": "I", "score": 1, "response": "The sale price is the list price minus the reduction:\n\n$1010 - $35 = $975$\n\nTotal installment cost:\n\n$337.60 + 18 \\times $43.61 = $337.60 + $784.98 = $1122.58$\n\nFinance charge:\n\n$1122.58 - $975 = $147.58$\n\nThe answer is (I)."}

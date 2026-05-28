@@ -1,0 +1,1 @@
+{"doc_id": "660d619330950848", "model": "GPT-5.5", "category": "economics", "pred": "E", "truth": "E", "score": 1, "response": "The spending multiplier is:\n\n\\[\n\\frac{1}{1 - MPC} = \\frac{1}{1 - 0.90} = \\frac{1}{0.10} = 10\n\\]\n\nSo a $100 increase in autonomous private investment shifts aggregate demand by:\n\n\\[\n100 \\times 10 = 1000\n\\]\n\nthe answer is (E)"}

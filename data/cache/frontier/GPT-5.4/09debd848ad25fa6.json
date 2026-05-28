@@ -1,0 +1,1 @@
+{"doc_id": "09debd848ad25fa6", "model": "GPT-5.4", "category": "computer science", "pred": "E", "truth": "E", "score": 1, "response": "By the Nyquist sampling theorem, to avoid aliasing, the sampling rate must be at least twice the highest frequency present in the signal.\n\nGiven bandwidth = 4 kHz\n\nMinimum sampling rate = 2 \u00d7 4 = 8 kHz\n\nSo, the answer is (E)"}
